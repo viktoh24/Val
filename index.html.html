@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Sawami Godwin ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            text-align: center;
+            color: white;
+            background: black;
+        }
+
+        .hero {
+            position: relative;
+            height: 100vh;
+            background: url('love.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            font-size: 40px;
+            color: #ffb6c1;
+        }
+
+        p {
+            font-size: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        button {
+            padding: 15px 35px;
+            font-size: 18px;
+            border: none;
+            border-radius: 40px;
+            margin: 20px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #yes {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #yes:hover {
+            background-color: #ff1e4d;
+        }
+
+        #no {
+            background-color: white;
+            color: black;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div class="overlay">
+        <h1>Sawami Godwin ❤️</h1>
+
+        <p>
+            Every moment with you feels like this waterfall —
+            powerful, beautiful, and unforgettable.
+        </p>
+
+        <p>
+            Through every splash, every laugh, every memory…
+            I choose you.
+        </p>
+
+        <h2>Will you be my Valentine, forever? 💖</h2>
+
+        <button id="yes" onclick="yesClick()">Yes, Viktoh ❤️</button>
+        <button id="no" onmouseover="moveButton()">No 😅</button>
+    </div>
+</div>
+
+<script>
+    function yesClick() {
+        document.body.innerHTML = `
+            <div style="background:black; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; color:white;">
+                <h1 style="color:#ff4d6d;">You just made me the happiest man alive 💖</h1>
+                <p style="font-size:22px;">I promise to love you deeper than the ocean and stronger than the waterfall.</p>
+                <h2>Forever with you, Sawami ❤️</h2>
+            </div>
+        `;
+    }
+
+    function moveButton() {
+        var x = Math.random() * window.innerWidth;
+        var y = Math.random() * window.innerHeight;
+        document.getElementById("no").style.left = x + "px";
+        document.getElementById("no").style.top = y + "px";
+    }
+</script>
+
+</body>
+</html>
